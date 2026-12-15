@@ -12,9 +12,10 @@ SRC_URI = " \
 	   file://init \
 	   file://hostapd.service \
 	   file://0000-hostapd.patch;apply=yes \
+	   file://0001-outdated-function-signature.patch;apply=yes \
 "
 
-SRC_URI[sha256sum] = "2b3facb632fd4f65e32f4bf82a76b4b72c501f995a4f62e330219fe7aed1747a"
+SRC_URI[sha256sum] = "f43502561c28ba47ab77e18e1a973d07361c68cc8b14178e619bd5796b70eabd"
 
 S = "${UNPACKDIR}/hostapd-${PV}"
 B = "${UNPACKDIR}/hostapd-${PV}/hostapd"
