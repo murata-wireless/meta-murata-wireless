@@ -528,7 +528,7 @@ function prepare_for_cypress() {
      cp /lib/firmware/brcm/CYW4343A2_001.003.016.0071.0017.1YN.hcd /lib/firmware/brcm/BCM.hcd
     ;;
   2AE-USB|AE-USB|2BC-USB|BC-USB)
-     cp /lib/firmware/brcm/murata-master/_CYW4373A0_001.001.025.0119.0000.2AE.USB_FCC.hcd /lib/firmware/brcm/BCM.hcd
+     cp /lib/firmware/brcm/murata-master/_BCM4373A0_001.001.025.0119.0261.USB.PCM1.FCC.CE.2AE.hcd /lib/firmware/brcm/BCM.hcd
     ;;
   2AE|AE)
      cp /lib/firmware/cypress/cyfmac4373-sdio.2AE.bin /lib/firmware/cypress/cyfmac4373-sdio.bin
