@@ -34,10 +34,8 @@ CONFIG_DRIVER_NL80211=y
 # QCA vendor extensions to nl80211
 #CONFIG_DRIVER_NL80211_QCA=y
 
-CONFIG_DRIVER_BRCM_WL=y
-
-# IFX vendor extensions to nl80211
-CONFIG_DRIVER_NL80211_IFX=y
+# INF vendor extensions to nl80211
+CONFIG_DRIVER_NL80211_INF=y
 
 # driver_nl80211.c requires libnl. If you are compiling it yourself
 # you may need to point hostapd to your version of libnl.
@@ -689,7 +687,7 @@ CONFIG_TESTING_OPTIONS=y
 # Experimental implementation based on IEEE P802.11z/D2.6 and the protocol
 # design is still subject to change. As such, this should not yet be enabled in
 # production use.
-#CONFIG_PASN=y
+CONFIG_PASN=y
 
 # Disable support for Radio Measurement (IEEE 802.11k) and supported operating
 # class indication. Removing these is not recommended since they can help the
@@ -702,3 +700,6 @@ CONFIG_TESTING_OPTIONS=y
 
 # Disable support for WMM admission control
 #CONFIG_NO_WMM_AC=y
+
+# Wi-Fi Aware unsynchronized service discovery (NAN USD)
+CONFIG_NAN_USD=y
