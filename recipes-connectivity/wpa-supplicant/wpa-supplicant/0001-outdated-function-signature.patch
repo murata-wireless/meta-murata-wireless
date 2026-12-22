@@ -1,0 +1,27 @@
+From 02353875a4934040f2325ceb4714967e5b2a2104 Mon Sep 17 00:00:00 2001
+From: Jameel kareem <jkareem@murata.com>
+Date: Tue, 15 Dec 2026 12:04:04 -0500
+Subject: [PATCH] outdated function signature
+
+Upstream-Status: Inappropriate [oe specific]
+
+---
+ src/drivers/driver_nl80211.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/src/drivers/driver_nl80211.c b/src/drivers/driver_nl80211.c
+index fa03511..fe7e52b 100644
+--- a/src/drivers/driver_nl80211.c
++++ b/src/drivers/driver_nl80211.c
+@@ -12258,7 +12258,7 @@ int nl80211_wl_command(void *priv, char *cmd, char *buf, size_t buf_len)
+ 	NLA_PUT_U32(msg, NL80211_ATTR_VENDOR_SUBCMD, BRCM_VENDOR_SCMD_PRIV_STR);
+ 	NLA_PUT(msg, NL80211_ATTR_VENDOR_DATA, msglen, nlioc);
+ 
+-	ret = send_and_recv(drv->global, drv->global->nl, msg,
++	ret = send_and_recv(drv, drv->global->nl, msg,
+ 			    nl80211_wl_reply_handler, outbuf, NULL, NULL, NULL);
+ 	msg = NULL;
+ 	if (ret) {
+-- 
+2.34.1
+
