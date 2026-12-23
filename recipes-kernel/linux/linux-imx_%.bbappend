@@ -3,7 +3,7 @@
 
 FILESEXTRAPATHS:prepend := "${THISDIR}/${PN}:"
 
-SRC_URI:append = " file://0001-patch-longma-fmac.patch \
+SRC_URI:append = " file://0001-infineon-fmac-6.12.34.patch \
                    file://0002-murata-customized-string.patch \
                    file://0003-defconfig-imx8.patch \
                    file://0004-murata-dts-imx8.patch \
