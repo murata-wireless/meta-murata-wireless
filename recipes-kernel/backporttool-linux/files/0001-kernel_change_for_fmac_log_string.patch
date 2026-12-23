@@ -1,12 +1,24 @@
+From 0d04555198b739bd11c32c0003ba89d9f5a086da Mon Sep 17 00:00:00 2001
+From: Jameel kareem <jkareem@murata.com>
+Date: Fri, 18 Dec 2026 13:09:57 -0500
+Subject: [PATCH 2/2] medusa custom
+
+---
+ drivers/net/wireless/broadcom/brcm80211/brcmfmac/common.c | 1 +
+ 1 file changed, 1 insertion(+)
+
 diff --git a/drivers/net/wireless/broadcom/brcm80211/brcmfmac/common.c b/drivers/net/wireless/broadcom/brcm80211/brcmfmac/common.c
-index 02b6d8d..ab8e096 100644
+index 61b3241..765bab1 100644
 --- a/drivers/net/wireless/broadcom/brcm80211/brcmfmac/common.c
 +++ b/drivers/net/wireless/broadcom/brcm80211/brcmfmac/common.c
-@@ -491,6 +491,7 @@ int brcmf_c_preinit_dcmds(struct brcmf_if *ifp)
+@@ -519,6 +519,7 @@ int brcmf_c_preinit_dcmds(struct brcmf_if *ifp)
  	strsep(&ptr, "\n");
  
  	/* Print fw version info */
-+    brcmf_info("Murata Customized Version: imx-kirkstone-longma_r1.0\n");
++	brcmf_info("Murata Customized Version: imx-mickledore-medusa_r1.0\n");
  	brcmf_info("Firmware: %s %s\n", ri->chipname, buf);
  
  	/* locate firmware version number for ethtool */
+-- 
+2.34.1
+

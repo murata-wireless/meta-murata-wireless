@@ -11,15 +11,13 @@ LIC_FILES_CHKSUM = "file://COPYING;md5=6bc538ed5bd9a7fc9398086aedcd7e46"
 
 
 SRC_URI =  " \
-    https://github.com/Infineon/ifx-backports/archive/refs/tags/release-v6.1.145-2026_0407.tar.gz;protocol=http;destsuffix=cyw-fmac;name=cyw-fmac \
-	file://0001-kernel_change_for_fmac_log_string.patch;apply=yes \
+    https://github.com/Infineon/ifx-backports/archive/refs/tags/release-v6.1.145-2026_1202.tar.gz;protocol=http;destsuffix=cyw-fmac;name=cyw-fmac \
+    file://0001-kernel_change_for_fmac_log_string.patch;apply=yes \
     file://0002-yacc-flex-in-kconf-makefile.patch;apply=yes \
-	file://0003-suppress-warnings-as-errors.patch;apply=yes \
-	file://0007-SoftAP-Kernel-Dump-Fix.patch;apply=yes \
 "
 
-SRC_URI[cyw-fmac.sha256sum]="a6c0954a8bf4fe49b92705820daf9cc77ee5efdc4a24feb2406dc1d6154e6230"
-S = "${WORKDIR}/ifx-backports-release-v6.1.145-2026_0407/v6.1.145-backports"
+SRC_URI[cyw-fmac.sha256sum]="c1064636164bb6bb05cbe00f2d3d1715e20518eef29d7d58721ce53fd7638a8c"
+S = "${WORKDIR}/ifx-backports-release-v6.1.145-2026_1202/v6.1.145-backports"
 
 
 EXTRA_OEMAKE = "KLIB_BUILD=${STAGING_KERNEL_DIR} KLIB=${D} DESTDIR=${D}"

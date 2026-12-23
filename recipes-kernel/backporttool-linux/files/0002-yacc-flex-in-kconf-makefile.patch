@@ -1,37 +1,30 @@
-diff --git a/Makefile b/Makefile
-index 548d813..4f8c9be 100644
---- a/Makefile
-+++ b/Makefile
-@@ -3,7 +3,6 @@
- #
- 
- ifeq ($(KERNELRELEASE),)
--
- MAKEFLAGS += --no-print-directory
- SHELL := /bin/bash
- BACKPORT_DIR := $(shell pwd)
+From 17443d0333039436a5e9acd47ca3d74175d7c5bd Mon Sep 17 00:00:00 2001
+From: Jameel kareem <jkareem@murata.com>
+Date: Fri, 18 Dec 2026 13:01:53 -0500
+Subject: [PATCH 1/2] makefile changes
+
+---
+ Makefile.real  | 6 +++---
+ kconf/Makefile | 4 ++--
+ 2 files changed, 5 insertions(+), 5 deletions(-)
+
 diff --git a/Makefile.real b/Makefile.real
-index 6550802..338af69 100644
+index 6550802..4f5cc29 100644
 --- a/Makefile.real
 +++ b/Makefile.real
-@@ -19,11 +19,12 @@ menuconfig:
- .PHONY: listnewconfig oldaskconfig oldconfig \
+@@ -20,9 +20,9 @@ menuconfig:
  	silentoldconfig olddefconfig oldnoconfig \
  	allnoconfig allyesconfig allmodconfig \
--	alldefconfig randconfig
+ 	alldefconfig randconfig
 -listnewconfig oldaskconfig oldconfig \
 -silentoldconfig olddefconfig oldnoconfig \
 -allnoconfig allyesconfig allmodconfig \
--alldefconfig randconfig:
-+	alldefconfig randconfig \
 +	listnewconfig oldaskconfig oldconfig \
 +	silentoldconfig olddefconfig oldnoconfig \
 +	allnoconfig allyesconfig allmodconfig \
-+	alldefconfig
-+randconfig:
+ alldefconfig randconfig:
  	@$(MAKE) -C kconf conf
  	@./kconf/conf --$@ Kconfig
- 
 diff --git a/kconf/Makefile b/kconf/Makefile
 index 2004c44..8f2c01d 100644
 --- a/kconf/Makefile
@@ -46,3 +39,6 @@ index 2004c44..8f2c01d 100644
  %.lex.c: %.l
 -	$(LEX) -o$@ -L $<
 +	flex -o$@ -L $<
+-- 
+2.34.1
+
